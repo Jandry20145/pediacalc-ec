@@ -3,3 +3,6 @@ dist
 dev-dist
 *.log
 .claude
+
+# Configuración local de MCP
+.mcp.json
